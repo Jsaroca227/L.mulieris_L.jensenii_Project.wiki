@@ -1,7 +1,7 @@
 ### Overview
 
 
-## References
+# References
 
 ### Context
 
@@ -9,7 +9,7 @@
 ### Goals
 
 ### Proposed Solutions
-## Steps
+# Steps
 
 
 ### Milestones
