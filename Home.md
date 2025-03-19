@@ -12,6 +12,20 @@ Using the HumanMetagenomeDB, SRA run IDs for fecal metagenomes from healthy fema
 
 ## **References**
 
+[Comparative Study Between The Two Species](https://pubmed.ncbi.nlm.nih.gov/32817455/)
+
+[Sylph - GitHub](https://github.com/bluenote-1577/sylph)
+
+[Shotgun Sequencing](https://www.genome.gov/genetics-glossary/Shotgun-Sequencing#:~:text=Definition&text=Shotgun%20sequencing%20is%20a%20laboratory,fragments%20that%20are%20sequenced%20individually)
+
+[Metagenomics](https://pmc.ncbi.nlm.nih.gov/articles/PMC3351745/)
+
+[Why care about Metagenomics?](https://www.cosmosid.com/blog/why-is-metagenomics-important/#:~:text=Simply%20put%2C%20it's%20because%20metagenomics,understanding%20of%20the%20microbial%20world)
+
+[Gut Microbiome](https://news.uchicago.edu/explainer/how-microbiome-affects-human-health-explained)
+
+[Lactobacillus Jensenii](https://www.webmd.com/vitamins/ai/ingredientmono-1677/lactobacillus-jensenii)
+
 ## Context
 
 Understanding the presence of specific species within microbiomes is crucial for assessing their role in human health. _Lactobacillus mulieris_ and _Lactobacillus jensenii_ are dominant in the healthy female urogenital microbiome, yet their presence in the GI tract remains uncertain. This project will address this by using the HumanMetagenomeDB to retrieve SRA run IDs for fecal metagenomes from healthy females. Reference genomes for both species will then be used as “bait” in Sylph’s genome-to-metagenome containment average nucleotide identity analysis. Sylph is used as it is more precise in species-level profiling, it is 50x faster than other methods, and it gives accurate ANI estimates. This approach will help determine whether these species extend beyond the urogenital tract. Identifying their presence in the GI tract may offer insights into their potential role in gut health and the overall well-being of the human body.
@@ -31,13 +45,32 @@ Understanding the presence of specific species within microbiomes is crucial for
 ## Proposed Solutions
 **Steps:**
 
+1. Download SRA run ID from the HumanMetagenomeDB
+* Filters: “HMgDB Sample Site 1”: “gut”, “HMgDB Diagnosis”: “control”, “Sex”: “female”
+* Download the 482 metagenomes as a CSV file
+* Parse to filter relevant columns necessary
+* Download “bait” reference genomes of _L.mulieris_ and _L.jensenii_ from NCBI, using faster-dump
 
+2. Python Script
+* Iterate through the list of SRA run IDs, proceed one at a time
+* Download the metagenome data in a FASTQ format
+* Run Sylph to compare metagenome with the reference genomes
+* Compute and log average nucleotide identity (ANI)
+* Delete processed SRA data to free up space
+* Store and log results
+
+3. Results
+* SRA Run ID
+* ANI score for both _L.mulieris_ and _L.jensenii_
+* Confidence threshold for presence/absence
+
+4. Analyze results
+* Identify which metagenomes show evidence of _L.mulieris_ and _L.jensenii_
+* Summarize findings
 
 **Flowchart**
 
-
 <img width="715" alt="Screenshot 2025-03-18 at 7 08 56 PM" src="https://github.com/user-attachments/assets/33144d21-3315-4cf8-93c3-ebd548b9338c" />
-
 
 
 ## Milestones
