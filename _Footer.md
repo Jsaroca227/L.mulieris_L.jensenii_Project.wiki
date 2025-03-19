@@ -8,7 +8,7 @@ Both _Lactobacillus mulieris_ and _Lactobacillus jensenii_ are dominant members 
 Using the HumanMetagenomeDB, SRA run IDs for fecal metagenomes from healthy females will be retrieved. Reference genomes for _L. mulieris_ and _L. jensenii_ will then be used as “bait” in Sylph’s genome-to-metagenome containment analysis, which leverages zero-inflated Poisson k-mer statistics. Sylph uses a statistical method to estimate k-mer containment for low coverage genomes. There are other programs such as Kraken and MetaPhlAn, however, Sylph is used as it is more precise in species-level profiling, it is 50x faster than other methods, and it gives accurate ANI estimates. We will determine the presence of these species in the GI tract, this will offer insights into their broader role in gut health and in the overall well-being, including immune function and mental health.
 
 
-References
+# References
 
 ## Context
 
@@ -16,12 +16,12 @@ Understanding the presence of specific species within microbiomes is crucial for
 
 ## Goals
 
-Goals:
+**Goals:**
 * Provide an efficient, contained solution to finding _L. jensenii_ and _L. mulieris_ in a Human Female GI microbiome
 * Return and interpret ANI results
 * Return probabilities of _L. jensenii_ and _L. mulieris_ being present in Female fecal samples in HumanMetagenomeDB
 
-Non-goals:
+**Non-goals:**
 * No need to visualize output data
 * Analyze Male and non-GI microbiomes
 
