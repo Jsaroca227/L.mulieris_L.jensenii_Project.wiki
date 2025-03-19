@@ -70,7 +70,7 @@ Understanding the presence of specific species within microbiomes is crucial for
 
 **Flowchart**
 
-<img width="715" alt="Screenshot 2025-03-18 at 7 08 56 PM" src="https://github.com/user-attachments/assets/33144d21-3315-4cf8-93c3-ebd548b9338c" />
+<img width="658" alt="Screenshot 2025-03-19 at 4 19 33 PM" src="https://github.com/user-attachments/assets/a6dcf0bb-29a7-4f8b-bd4f-7bfe33fa29d6" />
 
 
 ## Milestones
