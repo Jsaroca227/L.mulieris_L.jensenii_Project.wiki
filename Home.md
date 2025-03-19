@@ -74,5 +74,5 @@ Understanding the presence of specific species within microbiomes is crucial for
 
 
 ## Milestones
-
+<img width="845" alt="Screenshot 2025-03-19 at 1 58 41 PM" src="https://github.com/user-attachments/assets/bbe088cb-e51b-4bf5-bae3-b3189a95cc5e" />
 
