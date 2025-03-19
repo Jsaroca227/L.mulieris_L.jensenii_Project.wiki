@@ -2,7 +2,7 @@
 
 Max Bates, Shreya Bhai, Samiah Iqbal, and Junelle Saroca
 
-# Overview
+## Overview
 
 Microbiomes are communities of microorganisms that occupy specific areas of the body. The human body has many distinct microbiomes, however, the most significant microbiome is the gut microbiome. In terms of the gut microbiome, these microorganisms, also known as microbiota, interact with the body’s cells in the large intestine through chemical signaling and they also play a role in nutrient digestion. Additionally, metagenomics is the genetic analysis of genomes in environmental samples. It enables researchers to study these communities and understand their functions. Within metagenomics, metagenomes represent the total genetic content of all microbiota in a sample. A type of sequencing is shotgun metagenomic sequencing, it is a technique that allows researchers to determine the DNA sequence of organisms. This technique is important as it allows for the identification of individual species within these microbial communities. It gives us an understanding of the microbial diversity within the human body.
 
@@ -10,7 +10,7 @@ Both _Lactobacillus mulieris_ and _Lactobacillus jensenii_ are dominant members 
  
 Using the HumanMetagenomeDB, SRA run IDs for fecal metagenomes from healthy females will be retrieved. Reference genomes for _L. mulieris_ and _L. jensenii_ will then be used as “bait” in Sylph’s genome-to-metagenome containment analysis, which leverages zero-inflated Poisson k-mer statistics. Sylph uses a statistical method to estimate k-mer containment for low coverage genomes. There are other programs such as Kraken and MetaPhlAn, however, Sylph is used as it is more precise in species-level profiling, it is 50x faster than other methods, and it gives accurate ANI estimates. We will determine the presence of these species in the GI tract, this will offer insights into their broader role in gut health and in the overall well-being, including immune function and mental health.
 
-# References
+## **References**
 
 ## Context
 
