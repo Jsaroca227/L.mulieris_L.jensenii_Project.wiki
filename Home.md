@@ -49,8 +49,8 @@ Understanding the presence of specific species within microbiomes is crucial for
 * Filters: “HMgDB Sample Site 1”: “gut”, “HMgDB Diagnosis”: “control”, “Sex”: “female”
 * Download the 482 metagenomes as a CSV file
 * Parse to filter relevant columns necessary in Python code 
-* Download “bait” reference genomes of _L.mulieris_ and _L.jensenii_ from NCBI, using faster-dump
-   * From NCBI, we copied the datasets and input that to the terminal
+* Download “bait” reference genomes of _L.mulieris_ and _L.jensenii_ from NCBI
+   * From NCBI, we retrieved the refseq genomes using "datasets" and input that to the terminal
    * Unzip the dataset
 
 2. Python Script
