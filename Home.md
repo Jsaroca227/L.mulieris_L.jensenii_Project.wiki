@@ -40,6 +40,8 @@ Understanding the presence of specific species within microbiomes is crucial for
 **Non-goals:**
 * No need to visualize output data
 * Analyze Male and non-GI microbiomes
+* No need to store all genomes that are being compared to the reference genomes
+
 
 
 ## Proposed Solutions
