@@ -38,10 +38,10 @@ Understanding the presence of specific species within microbiomes is crucial for
 * Return probabilities of _L. jensenii_ and _L. mulieris_ being present in Female fecal samples in HumanMetagenomeDB
 
 **Non-goals:**
-* No need to visualize output data
+* Visualize output data
 * Analyze Male and non-GI microbiomes
-* No need to store all genomes that are being compared to the reference genomes
-
+* Store all genomes that are being compared to the reference genomes
+* Compare Sylph to other similar tools
 
 
 ## Proposed Solutions
