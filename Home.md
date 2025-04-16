@@ -63,10 +63,10 @@ Understanding the presence of specific species within microbiomes is crucial for
 * Delete processed SRA data to free up space
 * Continue to loop through all 482 metagenomes
 
-3. Results in CSV file
-* SRA Run ID
-* ANI score for both _L.mulieris_ and _L.jensenii_
-* Confidence threshold for presence/absence of the reference genomes
+3. Results to .txt and .log file(s)
+* Processed SRA IDs
+* Current SRA ID that is processing
+* Sylph ANI score for both _L.mulieris_ and _L.jensenii_
 
 4. Analyze results
 * Identify which metagenomes show evidence of _L.mulieris_ and _L.jensenii_
