@@ -49,7 +49,7 @@ Understanding the presence of specific species within microbiomes is crucial for
 
 1. Download SRA run ID from the HumanMetagenomeDB
 * Filters: “HMgDB Sample Site 1”: “gut”, “HMgDB Diagnosis”: “control”, “Sex”: “female”
-* Download the 482 metagenomes as a CSV file
+* Download the 482 metagenomes as a .csv file
 * Parse to filter relevant columns necessary in Python code 
 * Download “bait” reference genomes of _L.mulieris_ and _L.jensenii_ from NCBI
    * From NCBI, we retrieved the refseq genomes using "datasets" and input that to the terminal
@@ -63,7 +63,7 @@ Understanding the presence of specific species within microbiomes is crucial for
 * Delete processed SRA data to free up space
 * Continue to loop through all 482 metagenomes
 
-3. Results to .txt and .log file(s)
+3. Results to .tsv and .log file(s)
 * Processed SRA IDs
 * Current SRA ID that is processing
 * Sylph ANI score for both _L.mulieris_ and _L.jensenii_
